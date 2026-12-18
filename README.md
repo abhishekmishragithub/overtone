@@ -12,7 +12,7 @@ I trained five small neural networks to play a techno set in the browser. Moss, 
 
 ## Give the band directions
 
-A cue is a musical change that starts on the next available bar. A bar lasts 1.6 seconds. Watch the countdown. Try switching styles during playback, clicking Build up for four bars followed by a drop, or clicking Drop the beat to skip the build. Tap a musician to mute them. Tap squares to loop a custom part. Undo reverses the last edit.
+A cue is a musical change that starts on the next available bar. A bar lasts 1.6 seconds. Watch the countdown. Try switching styles during playback, clicking Build up for four bars followed by a drop, or clicking Drop the beat for a four-beat pickup. Count 4, 3, 2, 1 with the band. Tap a musician to mute them. Tap squares to loop a custom part. Undo reverses the last edit.
 
 Type “play jazz”, “mute bass for four bars”, “only keys”, “more swing”, “make it darker” or “drop the beat” and press Cue. Talk uses speech recognition where the browser supports it. It asks before listening and the browser may use an external speech provider. The public app maps a limited vocabulary to musical controls. If speech recognition is unavailable, use the text box. Voice drop is a separate local sampler. It never uploads the name clip.
 
