@@ -20,7 +20,7 @@
   
   
   
-  <link rel="stylesheet" href="./assets/overtone/mix.css">
+  <link rel="stylesheet" href="./assets/overtone/mix.css?v=dec27a">
   
   <meta property="og:image" content="https://abhishekmishra.dev/assets/overtone/cover.jpg">
   <meta property="og:image:width" content="1200">
@@ -52,7 +52,8 @@
 </header>
 
     <main id="main" tabindex="-1"><article id="overtone">
-  <div class="ot-title"><h1>Overtone</h1><span>150 BPM <i>·</i> F minor</span></div>
+  <div class="ot-title"><h1>Overtone</h1><span class="ot-tempo">150 BPM <i>·</i> F minor</span>
+    <button type="button" id="minimal" aria-pressed="false" hidden><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="1.5" y="2.5" width="13" height="11" rx="2"/><path d="M2 9.5h12"/></svg><span>Minimal</span></button></div>
   <p class="ot-intro">I trained five tiny neural networks to play techno together. The bassist is a frog.</p>
   <details class="ot-help" id="help">
     <summary><span aria-hidden="true">?</span> How to play</summary>
@@ -125,7 +126,8 @@
     <div class="ot-hint" role="status" id="hint">Talk or type a cue. Try “play jazz” or “mute bass for 4 bars”.</div>
   </section>
   <div class="ot-status"><span id="message" role="status" aria-live="polite">Loading the band…</span><button id="fresh">New take ↻</button></div>
-  <section class="ot-patterns">
+  <button type="button" id="patterns-toggle" hidden aria-expanded="false" aria-controls="pattern-grid">Patterns</button>
+  <section class="ot-patterns" id="pattern-grid">
     <div class="ot-title"><h2>Play along</h2><span id="bar">Bar 1</span></div>
     <p>Tap squares to loop your own beat. Tap a musician above to mute them.</p>
     <div id="lanes"></div>
@@ -139,7 +141,7 @@
   </details>
   <p class="ot-credit">Made by <a href="https://abhishekmishra.dev/">Abhishek Mishra</a> · <a href="https://abhishekmishra.dev/archive/?type=project">More projects →</a></p>
 </article>
-<script defer src="./assets/overtone/mix.js"></script>
+<script defer src="./assets/overtone/mix.js?v=dec27a"></script>
 </main>
     <footer class="site-footer">
   <span>Abhishek Mishra <span class="footer-location">· Bengaluru</span></span>
